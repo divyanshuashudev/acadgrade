@@ -1,0 +1,4 @@
+project_id = "sw12-dashboard"
+
+[functions.sheets-sync]
+verify_jwt = false
